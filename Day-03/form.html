@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>This is the form</h2>
+    <hr>
+    <h3>Basic form 1</h3>
+    <div>
+        <form action="/submit" method="post" style="margin-top: 20px;">
+            <label for="first_name">First Name:</label>
+            <input type="text" placeholder="enter your First name." id="first_name" name="first_name">
+            <br><br>
+            <label for="last_name">Last Name:</label>
+            <input type="text" placeholder="enter your Last name." id="last_name" name="last_name">
+            <br><br>
+            <label for="email"> Email:</label>
+            <input type="email" placeholder="Enter email" id="email" name="email">
+            <br><br>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+    <br>
+    <hr><br>
+    <h2>Form 2</h2>
+    <div>
+        <form action="" method="get">
+            <label for="username"> Username:</label>
+            <input type="text" name="username" id="username" placeholder="username">
+            <br><br>
+            <label for="Email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Email">
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="password">
+            <br><br>
+            <label for="number">Phone Number:</label>
+            <input type="number" id="num" name="number">
+            <br><br>
+            <label for="url">Social media link:</label>
+            <input type="url" id="url" name="url">
+            <br><br>
+            <button type="submit"> Submit</button>
+
+        </form>
+
+    </div>
+    <br>
+    <hr><br>
+    <h2>Form 3</h2>
+    <div>
+        <form>
+            <input type="date" name="" id="">
+            <br><br>
+            <input type="time" name="" id="">
+            <br><br>
+            <input type="datetime-local" name="" id="">
+            <br><br>
+            <input type="month" name="month" id="input">
+            <br><br>
+            <input type="week" name="week" id="week">
+            <br><br>
+            <button type="submit"> Submit</button>
+        </form>
+    </div>
+    <hr>
+    <h2>Form 4</h2>
+    <div>
+        <p>Select your subjects </p>
+        <form action="">
+            <label for="intrest-html"> subjects:</label>
+            <ul>
+                <li><label for="intrest">html</label><input type="checkbox" name="intrest" value="html"
+                        id="intrest-html"></li>
+                <li><label for="intrest">css</label><input type="checkbox" name="intrest" value="css" id="intrest-css">
+                </li>
+                <li><label for="intrest">js</label><input type="checkbox" name="intrest" value="js" id="intrest-js">
+                </li>
+            </ul>
+
+            <label for="gender">Male</label><input type="radio" name="gender" id="gender" value="male"
+                placeholder="male">
+            <label for="gender">female</label><input type="radio" name="gender" id="gender" value="female">
+        </form>
+    </div>
+    <br>
+    <hr><br>
+
+    <h2>Form5</h2>
+    <div>
+        <form>
+            <select id="" name="" required>
+                <option value="">Select the subject</option>
+                <option value='html'>html</option>
+                <option value='css'>css</option>
+                <option value='js'>js</option>
+                <option value='react'>react</option>
+            </select>
+            <button type="submit">Submit </button>
+        </form>
+    </div>
+    <br>
+    <hr><br>
+
+    <h2> Form 6</h2>
+    <div>
+        <form action="">
+            <select name="technology" id="">
+                <option value="">Select the Technology</option>
+                <optgroup label="Web Dev">
+                    <option value='html'>HTML</option>
+                    <option value='css'>Cascad Style Sheet</option>
+                    <option value='js'>Javascript </option>
+                    <option value='react'>React</option>
+                </optgroup>
+
+                <optgroup label="Programming">
+                    <option value='java'>Java</option>
+                    <option value='python'>Python</option>
+                    <option value='c'>C</option>
+                    <option value='c++'>C++</option>
+                </optgroup>
+            </select>
+            <br><br>
+            <label for="notes">Feedback:</label><br>
+            <textarea name="notes" id="notes" rows="4" cols="40" placeholder="How was your Exprience"
+                maxlength="100"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div>
+        <form action="" enctype="multipart/form-data">
+            <label for="file">Upload your file:</label>
+            <input type="file" name="file" id="file" accept=".png, .jpeg, .pdf">
+            <br><br>
+            <label for="file">Upload your multipal file:</label>
+            <input type="file" name="file" id="file" accept="image/*, *.pdf">
+            <br>
+        </form>
+        <br>
+        1 <input type="range" name="min-max" id="" min="1" max="10" value="4"> 10
+        <br><br>
+        <label for="">This is the disabled:</label>
+        <input type="text" id="" name="" value="xyz" disabled>
+        <br>
+        <label for="">This is read-only input:</label>
+        <input type="text" id="" name="" value="xyz" readonly>
+        
+    </div>
+    <br>
+    <hr><br>
+
+
+</body>
+
+</html>
