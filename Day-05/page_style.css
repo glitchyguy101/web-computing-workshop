@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding:0;
+    background: linear-gradient(to top, #8aa8fb, #d79999);
+    /* background-color: #d79999; */
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    /* flex-direction: column; */
+    gap: 20px;  
+}
+
+.top-container{
+    display: flex;
+    padding: 20px 0;
+    margin:0;
+    min-height: 100vh;
+    gap: 20px;
+    flex-direction: row;
+    width: 500%;
+    justify-content: left;
+    background-color: #e8b777;
+    background: linear-gradient(to bottom, #8aa8fb, #d79999);
+}
+.container {
+    width: 100%;           /* Sets the horizontal size */
+    height: 50px;          /* Sets the vertical size */
+    padding: 2px;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc ;
+    border-radius: 50px;
+    background-color: #5289e7;
+    background: solid;
+    align-items: center;
+}
+
+.row-center {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    height: 100%;
+    padding-left: 20px; 
+}
+
+.about-sections{
+    display:flex;
+    background-color: #ba8053;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100px;
+    height:40px;
+    border-radius: 30px;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.contact-sections{
+    display:flex;
+    background-color: #ba8053;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100px;
+    height:40px;
+    border-radius: 30px;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.about{
+    display:flex;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 80px;
+    height:40px;
+    border-radius: 30px;
+}
+
+.contact{
+    display:flex;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100px;
+    height:40px;
+    border-radius: 30px;
+}
