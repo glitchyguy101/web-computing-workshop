@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding-top: 10px;
+    min-height: 100vh;
+    /* background: linear-gradient(to top, #8aa8fb, #d79999); */
+    /* background-color: #d79999; */
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    
+}
+.container1 {
+    display: flexbox;
+    width:50%;
+    background-color: aqua;
+    margin:10px;
+    padding: 15px;
+    flex-direction: column;
+}
+
+
+.container2 {
+    display: flex;
+    width:50%;
+    background-color: aqua;
+    margin:10px;
+    padding: 15px;
+    flex-direction: row;
+}
+
+.child-container1{
+    background-color: azure;
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+.child-container2{
+    background-color: rgb(61, 199, 199);
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+.child-container3{
+    background-color: rgb(28, 116, 116);
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+
+.child-container01{
+    background-color: azure;
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+.child-container02{
+    background-color: rgb(61, 199, 199);
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+.child-container03{
+    background-color: rgb(28, 116, 116);
+    padding-left:10px;
+    padding-right: 10px;
+    margin:10px;
+    display: flex;
+}
+
+p{
+    padding: -10px;
+
+}
