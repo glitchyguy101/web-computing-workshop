@@ -1,0 +1,92 @@
+body{
+/* background: linear-gradient(to bottom, #f89393, #9c9955);
+background-repeat: no-repeat;
+background-attachment:fixed;
+background-blend-mode: darken; */
+
+background-image: url('images.jpg');
+background-repeat: no-repeat;
+background-attachment: fixed;
+align-items: center;
+height: fit-content;
+justify-content: center;
+background-position: center;
+/* background-size:cover; */
+display: flex;
+}
+
+
+h1{
+    font-family: Dosis, system-ui;
+    font-weight: 500;
+    text-align: center;
+}
+
+
+p#p1{
+    font-family:'Times New Roman', Times, serif;
+    font-size:20px;
+    margin: 20px;
+}
+/* 
+p#p2{
+    text-decoration: rgb(59, 59, 129) dashed underline;
+    font-family: Dosis, system-ui;
+    font-size: 34;
+    /* border-style: solid;
+    border-width: 2px;
+    border-color: rgb(178, 96, 192); 
+    text-align: center;
+    border: groove 30px bisque;
+
+} */
+
+
+p#p3{
+    margin: 20px;
+  font-family: "Honk", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 35px;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 34,
+    "SHLN" 67;
+}
+
+
+.dosis-p2 {
+    margin: 20px;
+  font-family: Dosis, system-ui;
+  font-optical-sizing: auto;
+  font-weight: 706;
+  font-style: solid;
+}
+
+
+.top-container{
+    display: flex;
+    justify-content: center;
+    background-color: #e8b777;
+    background: linear-gradient(to bottom, #9c9955,  #f89393);   
+
+}
+.container {
+    width: 300px;           /* Sets the horizontal size */
+    height: 150px;          /* Sets the vertical size */
+    padding: 2px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border: 2px solid #ccc ;
+    border-radius: 50px;
+    background-color: #5289e7;
+    background: Transparent;
+}
+
+.row-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
