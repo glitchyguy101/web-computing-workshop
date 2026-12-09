@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <style>
+        .calc-btn {
+            height: 3.5rem;
+            font-size: 1.25rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body class="container" justify-content: center;>
+    <div class="card" style="background-color: antiquewhite;">
+        <div class="card-header bg-dark text-white text-center py-2 ">
+            <h1 class="h5 mb-0">Calculator</h1>
+        </div>
+        <div class="card-body">
+            <div class="row p-2">
+
+                <div class="row" style="margin: 2px;"><input type="text" id="number1" placeholder="Enter Number1">
+                </div>
+                <label for="operator">Choose operator:</label>
+                <div class="row" style="margin: 2px;">
+                    <select id="operator">
+                        <option value="+">Addition (+)</option>
+                        <option value="-">Subtraction (-)</option>
+                        <option value="*">Multiplication (*)</option>
+                        <option value="/">Division (/)</option>
+                    </select>
+                </div>
+                <div class="row py-2" style="margin: 2px;"><input type="text" id="number2" placeholder="Enter Number2">
+                </div>
+
+                <div class="col-3"><button id="btn" type="button" class="btn btn-primary w-100 calc-btn"
+                        data-action="equals">=</button></div>
+                <div class="col-12 mt-3">
+                    <div id="display" class="alert alert-info text-center">
+                        Result will appear here
+                    </div>
+                </div>
+
+                <!--                 
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="7">7</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="8">8</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="9">9</button></div>
+                <div class="col-3"><button type="button" class="btn btn-warning w-100 calc-btn"
+                        data-value="+">+</button></div>
+
+
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="4">4</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="5">5</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="6">6</button></div>
+                <div class="col-3"><button type="button" class="btn btn-warning w-100 calc-btn"
+                        data-value="-">&minus;</button></div>
+
+
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="1">1</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="2">2</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="3">3</button></div>
+                <div class="col-3"><button type="button" class="btn btn-warning w-100 calc-btn"
+                        data-value="*">&times;</button></div>
+
+
+                <div class="col-6"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value="0">0</button></div>
+                <div class="col-3"><button type="button" class="btn btn-light border w-100 calc-btn"
+                        data-value=".">.</button></div>
+                <div class="col-3"><button type="button" class="btn btn-warning w-100 calc-btn"
+                        data-value="*">&times;</button></div> -->
+
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <script>
+        let num1 = document.getElementById("number1");
+        let num2 = document.getElementById("number2");
+        let op = document.getElementById("operator");
+        let btn = document.getElementById("btn");
+        let display = document.getElementById("display");
+
+        function calculate() {
+
+            let n1 = Number(num1.value);
+            let n2 = Number(num2.value);
+
+            let result;
+
+            if (num1.value.trim() === "" || num2.value.trim() === "") {
+                result = "Please enter both numbers";
+            }
+
+            else {
+                switch (op.value) {
+
+                    case "+":
+                        result = n1 + n2;
+                        break;
+
+                    case "-":
+                        result = n1 - n2;
+                        break;
+
+                    case "*":
+                        result = n1 * n2;
+                        break;
+
+                    case "/":
+                        if (n2 === 0) {
+                            result = "Cannot divide by ZERO";
+                        }
+                        else {
+                            result = n1 / n2;
+                        }
+                        break;
+
+                    default:
+                        result = "Invalid operator";
+                }
+            }
+
+            display.textContent = result;
+        }
+
+        btn.addEventListener("click", calculate);
+
+    </script>
+
+</body>
+
+</html>
