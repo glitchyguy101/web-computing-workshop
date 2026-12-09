@@ -29,7 +29,9 @@ This repository combines practical lab exercises with comprehensive course notes
 | [Day-07](./Day-07) | Bootstrap layout and components |
 | [Day-08-bootstrap](./Day-08-bootstrap) | Bootstrap examples for responsive interfaces |
 | [day-09-bootstrap](./day-09-bootstrap) | Portfolio navigation, JavaScript, and Bootstrap exercises |
-| [day-10-git](./day-09-git) | Git theory-fundamentals, basic commands |
+| [day-10-git](./day-10-git) | Git theory-fundamentals, basic commands |
+| [day-11-git](./day-11-git) | Git and Github operations |
+| [day-12-git](./day-12-git) | JavaScript in webpage, DOM manipulations |
 
 
 ## Getting Started
