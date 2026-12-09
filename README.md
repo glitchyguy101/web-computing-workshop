@@ -50,6 +50,7 @@ No build system or package installation is required for the static exercises.
 Some Bootstrap exercises load the framework through a CDN, so an Internet connection may be required for those examples.
 
 ## Study Resources
+(Note: not uploaded yet..)
 
 - [Web Computing Course Notes](./Web_Computing_Course.md) — Internet, HTTP, HTML, CSS, JavaScript, Node.js, databases, modern frameworks, security, performance, and deployment.
 - [PostgreSQL Course Notes](./PostgreSQL_Course.md) — PostgreSQL architecture, data types, constraints, CRUD operations, joins, indexes, transactions, security, and Node.js integration.
