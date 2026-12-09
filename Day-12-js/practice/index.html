@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>this is the input output page to practice te JS</h1>
+    <input type="date" id="date-time">
+    <p>This is the selected data-time</p>
+    <p id="val1" style="background-color: beige;"></p>
+
+    <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+    <label for="vehicle1"> I have a bike</label><br>
+    <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+    <label for="vehicle2"> I have a car</label><br>
+    <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+    <label for="vehicle3"> I have a boat</label>
+    <p id="checkbox-vals" style="background-color: antiquewhite;"></p>
+
+
+    <input type="range" id="slider" min="0" max="20">
+    <p id="sliderVal" style="background-color: antiquewhite;"></p>
+
+    <!-- <input type="" -->
+
+    <script>
+        // initializing input and output variables
+        let dateTime = document.getElementById("date-time")
+        let val1 = document.getElementById("val1")
+
+        let checkbox1 = document.getElementById("vehicle1")
+        let checkbox2 = document.getElementById("vehicle2")
+        let checkbox3 = document.getElementById("vehicle3")
+        let checkboxVal = document.getElementById("checkbox-vals")
+
+        let slider = document.getElementById("slider")
+        let sliderVal = document.getElementById("sliderVal")
+
+        
+
+        // sliderVal.innerText = slider.value
+        function updateCheckBox() {
+            let selected = []
+            if (checkbox1.checked) {
+                selected.push(checkbox1.value)
+            }
+            if (checkbox2.checked) {
+                selected.push(checkbox2.value)
+            }
+            if (checkbox3.checked) {
+                selected.push(checkbox3.value)
+            }
+            if (selected.length === 0) {
+                checkboxVal.innerText = "Not selected yet.!"
+            } else {
+                checkboxVal.innerText = selected.join(", ")
+            }
+        }
+        // event listeners
+
+        slider.addEventListener("input", function () {
+            sliderVal.innerText = this.value
+        })
+        checkbox1.addEventListener("change", updateCheckBox)
+        checkbox2.addEventListener("change", updateCheckBox)
+        checkbox3.addEventListener("change", updateCheckBox)
+        dateTime.addEventListener("input", function () {
+            val1.innerText = this.value
+        })
+
+
+
+
+    </script>
+</body>
+
+</html>
