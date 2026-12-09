@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">Heading</h1>
+
+    <button id="btn"> Click here</button>
+    <p id="para1">1. Lorem ipsum dolor sit.</p>
+    <p id="para2">2. Lorem ipsum dolor sit amet.</p>
+    <p id="para3">3. Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+
+    <script>
+        let btn = document.getElementById("btn");
+        let para1 = document.getElementById("para1");
+        let para2 = document.getElementById("para2");
+
+        btn.addEventListener("click", function(){
+            const paras = document.querySelectorAll("p");
+            paras.forEach(function (el){                
+                el.style.backgroundColor = "aqua";
+            })
+        });
+    </script>
+    
+</body>
+</html>

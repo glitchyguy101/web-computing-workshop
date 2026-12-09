@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="heading">Headins</h1>
+    <button id="btn">Clicker here</button>
+
+    <p id="para1">Lorem, ipsum.</p>
+    <p id="para2">Lorem, ipsum dolor.</p>
+    <p id="para3">Lorem, ipsum.</p>
+    <p id="para4">Lorem, ipsum dolor.</p>
+
+    <script>
+        let btn = document.getElementById("btn");
+
+
+        btn.addEventListener("click", function () {
+
+            let paras = document.querySelectorAll("p");
+            let last_para = paras[paras.length - 1]
+            last_para.remove();
+        })
+    </script>
+</body>
+
+</html>

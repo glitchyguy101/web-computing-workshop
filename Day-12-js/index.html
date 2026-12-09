@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Document</title>
+</head>
+
+<body>
+    <h1 id="heading">Hello World</h1>
+    <button id="button">Click here</button>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt nam cum quo eius fuga voluptatibus culpa
+        aspernatur </p>
+
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur voluptates dolorum sit, aut quo
+        reiciendis nobis aliquam architecto deserunt id necessitatibus tempora nesciunt dolorem molestias modi hic
+        dignissimos illum! Est!</p>
+    <p class="para2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, illum, sint, incidunt consequuntur
+        natus sed ipsam animi nisi architecto tenetur iure dolorum rerum quas quasi modi debitis beatae eveniet! Dolor.
+    </p>
+    <!-- <ul id="subjects">
+        <li>Python</li>
+        <li>Javascript</li>
+        <li>C++</li>
+    </ul> -->
+
+    <script>
+
+        let button = document.getElementById("button");
+        const para = document.querySelector(".para");
+
+        function change_apprerance() {
+            para.innerHTML = "The button is clicked, and the content is changed";
+            para.style = "background-color:aqua";
+        }
+
+        // button.addEventListener("click", change_apprerance);
+
+        button.addEventListener("mouseover", function () {
+            para.innerHTML = "mouse over, and the content is changed";
+        });
+
+        button.addEventListener("mouseout", function (event) {
+            console.log(event);
+            console.log(event.type)
+
+            para.innerHTML = "mouse out, and the content is changed";
+        });
+    </script>
+</body>
+
+</html>
