@@ -32,6 +32,8 @@ This repository combines practical lab exercises with comprehensive course notes
 | [day-10-git](./day-10-git) | Git theory-fundamentals, basic commands |
 | [day-11-git](./day-11-git) | Git and Github operations |
 | [day-12-js](./day-12-js) | JavaScript in webpage, DOM manipulations |
+| [day-13-js](./day-13-js) | Node.js JavaScript Basics and Fundamentals  |
+| [day-14-tsql](./day-14-tsql) | Transact-SQL DATABASE using MS SQL Express Server and SQL SERVER MANAGEMENT STUDIO |
 
 
 ## Getting Started
@@ -46,6 +48,9 @@ No build system or package installation is required for the static exercises.
 - Bootstrap 5
 - SVG and XHTML
 - Markdown
+- Node.js
+- Transact-SQL using SSMS
+
 
 Some Bootstrap exercises load the framework through a CDN, so an Internet connection may be required for those examples.
 
