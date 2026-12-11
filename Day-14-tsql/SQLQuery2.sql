@@ -1,0 +1,5 @@
+SELECT TOP (1000) [user_id]
+      ,[FullName]
+      ,[Email]
+      ,[CreatedAt]
+  FROM [TodoAppDB].[dbo].[Users]
