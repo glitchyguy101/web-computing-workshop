@@ -9,11 +9,14 @@ This repository combines practical lab exercises with comprehensive course notes
 - Internet and web fundamentals
 - HTML5 structure and semantic elements
 - CSS3, layouts, responsiveness, and animations
-- JavaScript and browser-side behavior
+- JavaScript and Client-side (browser-side) behavior
 - Bootstrap components and responsive grids
 - Forms, media, tables, and iframe elements
 - Navigation, hover effects, and portfolio layouts
 - Git basics
+- JavaScript Fundamentals (Theory), Basics(loops, conditions, functions)
+- Transact-SQL, using SQLEXPRESS server and SQL SERVER Management Studio
+- Express-js backend, APIs, routes
 
 ## Repository Structure
 
@@ -34,6 +37,8 @@ This repository combines practical lab exercises with comprehensive course notes
 | [day-12-js](./day-12-js) | JavaScript in webpage, DOM manipulations |
 | [day-13-js](./day-13-js) | Node.js JavaScript Basics and Fundamentals  |
 | [day-14-tsql](./day-14-tsql) | Transact-SQL DATABASE using MS SQL Express Server and SQL SERVER MANAGEMENT STUDIO |
+| [day-15-tsql](./day-15-tsql) | TSQL joins and Express-js backend |
+| [Practical-Labs](./Labs) |  Practice problems  |
 
 
 ## Getting Started
@@ -48,7 +53,8 @@ No build system or package installation is required for the static exercises.
 - Bootstrap 5
 - SVG and XHTML
 - Markdown
-- Node.js
+- Node.js, npm
+- ExpressJS, Nodemon
 - Transact-SQL using SSMS
 
 
