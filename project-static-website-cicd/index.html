@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shravan Ambavale's personal page. Computer engineering student interested in software development, AI, and robotics.">
+  <title>Shravan Ambavale</title>
+  <style>
+    :root {
+      --ink: #26332c;
+      --green: #37634a;
+      --muted: #68746d;
+      --line: #dce4dc;
+      --paper: #f5f7f3;
+      --white: #fff;
+      --soft-green: #e8f0e7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    header a:first-child {
+      color: var(--green);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #233f2f;
+    }
+
+    main {
+      padding: 40px 0 24px;
+    }
+
+    section {
+      margin-bottom: 18px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--white);
+    }
+
+    #home,
+    #contact {
+      border-color: #d5e2d4;
+      background: var(--soft-green);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: var(--green);
+      font-size: clamp(36px, 8vw, 52px);
+      line-height: 1.15;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--green);
+      font-size: 24px;
+    }
+
+    h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .subtitle,
+    .muted {
+      color: var(--muted);
+    }
+
+    .project {
+      margin: 0 0 12px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #f8faf7;
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      padding: 20px 0 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 520px) {
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      main {
+        padding-top: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#home">Shravan Ambavale</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h1>Hi, I'm Shravan.</h1>
+      <p class="subtitle">Computer engineering student</p>
+      <p>I'm interested in software development, artificial intelligence, robotics, and emerging technology.</p>
+      <p>This webpage is being served from S3 bucket.</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm studying computer engineering and learning by building small projects. I enjoy exploring how software and intelligent systems can solve practical problems.</p>
+      <p class="muted">Areas of interest: software development, artificial intelligence, robotics.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3><a href="Day-05-with-portfolio_page/portfolio_page/page.html">Portfolio page</a></h3>
+        <p>A personal portfolio concept made with HTML and CSS.</p>
+      </article>
+      <article class="project">
+        <h3><a href="Day-12-js/practice/calculator.html">JavaScript calculator</a></h3>
+        <p>A basic calculator built while practicing JavaScript and DOM events.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Find me on <a href="https://github.com/glitchyguy101" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Shravan Ambavale
+  </footer>
+</body>
+</html>
