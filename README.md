@@ -17,6 +17,9 @@ This repository combines practical lab exercises with comprehensive course notes
 - JavaScript Fundamentals (Theory), Basics(loops, conditions, functions)
 - Transact-SQL, using SQLEXPRESS server and SQL SERVER Management Studio
 - Express-js backend, APIs, routes
+- AWS cloud fundamentals, IAM, S3, EC2, RDS, and Lambda
+- Data pipelines and static website CI/CD deployment
+- Express.js deployment with Microsoft SQL Server on EC2
 
 ## Repository Structure
 
@@ -38,6 +41,10 @@ This repository combines practical lab exercises with comprehensive course notes
 | [day-13-js](./day-13-js) | Node.js JavaScript Basics and Fundamentals  |
 | [day-14-tsql](./day-14-tsql) | Transact-SQL DATABASE using MS SQL Express Server and SQL SERVER MANAGEMENT STUDIO |
 | [day-15-tsql](./day-15-tsql) | TSQL joins and Express-js backend |
+| [Day-16-AWS](./Day-16-AWS) | AWS cloud fundamentals, IAM, S3, and EC2 |
+| [Day-17-AWS](./Day-17-AWS) | AWS account setup, EC2, RDS, Lambda, and cloud service models |
+| [Day-18-AWS](./Day-18-AWS) | Currency ETL pipeline and S3 CI/CD with GitHub Actions |
+| [Day-19-AWS](./Day-19-AWS) | Express.js and Microsoft SQL Server deployment on EC2 |
 | [Practical-Labs](./Labs) |  Practice problems  |
 
 
